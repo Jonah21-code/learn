@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>animation.com</title>
+    </head>
+    <style>
+        .div1{
+            position: relative;
+            border-radius: 10%;
+            height: 240px;
+            width: 240px;
+        background: var(--bg-color);
+            background-color: red;
+            transition: background-color 3s;
+            background-image: url(ppp.jpg);
+            animation:infinite reverse linear;
+            animation-iteration-count: infinite;
+            animation-direction:alternate-reverse;
+            margin: 0 200px 0 200px;
+            animation-fill-mode:both;
+            clip-path: stroke-box;
+            animation-name: snakemove;
+            animation-duration: 1s;
+            animation-delay: 1s;
+            transition: transform;
+        }
+        .div1:active{
+animation-play-state: paused;
+background-color: rgb(68, 0, 255);
+        }
+        @keyframes snakemove{
+            0%{ transform:scale(1.2) rotate(300deg) ;  left:40px; background-color: rgb(0, 204, 255); background-clip: padding-box;}
+            50%{transform: rotate(300deg) translate(100px 200px); left:900px; background-color: rgb(55, 0, 128);  background-image: url(jjj\ .jpg); border-radius: 100%; }
+            100%{ transform:  rotate(70deg);  left:80px; background-color: green; background-image: url(OIP.webp);}
+        }
+        .block{
+            background-color: aqua;
+            animation: scrolling linear;
+        }
+        @keyframes scrolling{
+            from{
+                opacity: 0;
+                scale:0.5;
+            }
+           to{
+            opacity: 1;
+            scale: 1;
+           }
+        }
+    </style>
+    <body>
+        <div class="div1">
+
+        </div>
+        <div class="scroll-element">
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+            <div class="block"></div>
+        </div>
+    </body>
+    
+</html>
